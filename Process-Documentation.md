@@ -47,3 +47,4 @@ Process documentation represents all documents produced during development and m
 | [45](https://github.com/lianahasan/Techeria/issues/45) | Unit testing | As a user I want all the functionalities of the website to be functioning properly. (Unit Testing) | Must have | Create a tests folder and do unit testing on some backend parts of the website.
 
 [Architecture Diagram](https://miro.com/app/board/o9J_lmWY0AY=/?invite_link_id=859367827099)
+![Architecture (3)](https://user-images.githubusercontent.com/29221005/140175121-5c253e0c-ef9d-4d26-bb39-10dddf3baa40.jpg)
