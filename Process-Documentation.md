@@ -2,7 +2,7 @@ Process documentation represents all documents produced during development and m
 
 
 
-First Iteration: 
+**First Iteration: **
 | Issue #| User Story title | User story description | Priority | Notes
 | --- | --- | --- | --- | --- |
 | 9 | Home page template  |As a user I want a home page template so that it has a constant theme. | Must have | A base or template for the home page 
@@ -22,4 +22,8 @@ First Iteration:
 
 
 
-Second Iteration 
+**Second Iteration **
+| Issue #| User Story title | User story description | Priority | Notes
+| --- | --- | --- | --- | --- |
+| 3 | Sign In |As a user I want a sign-in option at the top so that I can log into my account. | Must have | Signin added to the top is a dropdown for signing in as well as creating an account. Clicking the sign in option should lead to a page that asks for a username and password. The usernames and passwords should come from the database, so a Users table should be created in the database. Signing in should bring you to the home page showing that you are signed in.
+| 16 | Connect pages to toolbar |As a user I want to be able to click on different webpages that I can access through the toolbar | Must have | Connect all the webpages in the toolbar, like about, contact, etc in the Techeria website, so that users can click on them and it will bring them to that webpage.
