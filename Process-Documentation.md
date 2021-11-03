@@ -34,4 +34,4 @@ Process documentation represents all documents produced during development and m
 | 27 | Categories in Toolbar |As a user I want to be able to access the categories from the toolbar.  | Must have | Adding a dropdown to the categories in the toolbar.
 | 29 | Dropdown Category |As a user I want to be able to access the categories from the toolbar.| Must have | Adding a dropdown to the categories in the toolbar.
 | 23 | Authentication |As a user I want to be able to be authenticated.| Must have | Completing user authentication.
-| 6 | Search Item |As a user I want to be able to click on an item in the search results and see the information on the Item Page. | Must have | Upon clicking an item, it sends you to a page that displays all the information about that item. All the information should be taken from the database.
+| [6](https://github.com/lianahasan/Techeria/issues/6) | Search Item |As a user I want to be able to click on an item in the search results and see the information on the Item Page. | Must have | Upon clicking an item, it sends you to a page that displays all the information about that item. All the information should be taken from the database.
