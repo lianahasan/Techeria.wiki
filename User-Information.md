@@ -1,3 +1,15 @@
 User Information goes here 
 
 User documentation covers manuals that are mainly prepared for end-users of the product and system administrators. User documentation includes tutorials, user guides, troubleshooting manuals, installation, and reference manuals.
+
+End-User Documentation
+This documentation aims to help the end-users. These are documents that provide instructions, whether in print, online, or offline.
+
+Quick Start Guide: 
+In order to get the full advantage of Techeria, we recommend creating an account. You can choose to be a buyer or seller, or become both if you would like. Sellers are able to sell any products they wish based on the categories we have. Such as, Computers, Phones, Tablets/Ipads, Accesorries, Chargers, TV, Speakers, or headsets. As a seller, you would be able to buy any products within the website and take advantage of other features within the website. Sellers would earn points as they sell products and buyers would be able to leave reviews for each product they purchase which would not only go in the product description page but also the seller's profile page in case buyers would like to learn more about the seller's previous sold and their reviews. 
+
+
+
+Troubleshooting Guide
+Video Tutorials
+FAQs (Frequently Asked Questions)
