@@ -7,6 +7,8 @@ First Iteration:
 
 [Burndown Chart](https://drive.google.com/file/d/1rW2WweOVpmj4qDBmsBySF-GR1sVpRAiV/view?usp=sharing)
 
+[Design Documentation](https://drive.google.com/file/d/1McFVzV1mPetkPiEpymJnguyTArGQQhGx/view?usp=sharing)
+
 
 
 
