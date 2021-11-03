@@ -23,6 +23,9 @@ Navbar: The website toolbar consists of a
 
 ![Screen Recording 2021-11-03 at 3 08 21 PM (1)](https://user-images.githubusercontent.com/29221005/140177598-307eefa1-0a58-4624-bea0-b84f77ae54b8.gif)
 
+**Carousel Slideshow**
+This carousel features our latest products that our users might enjoy. 
+
 
 
 **Troubleshooting Guide**
