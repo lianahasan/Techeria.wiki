@@ -1,3 +1,7 @@
+Process documentation represents all documents produced during development and maintenance that describe… well, process. The common examples of process documentation are project plans, test schedules, reports, standards, meeting notes, or even business correspondence.
+
+
+
 First Iteration: 
 | Issue #| User Story title | User story description | Priority | Notes
 | --- | --- | --- | --- | --- |
