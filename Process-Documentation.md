@@ -1,4 +1,8 @@
 First Iteration: 
+| Issue #| User Story title | User story description | Priority | Notes
+| --- | --- | --- | --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
 
 
 Issue #	User Story title 	User story description 	Priority	Notes 
