@@ -6,7 +6,8 @@ First Iteration:
 | #7 | Sign Up option | As a user I want a signup option so that I can be able to signup for an account.  | Must have | In the dropdown for the signin element at the top there should be an option to ‘Create account’. On the signin page for creating an account, there are boxes to enter in your name, email, phone number and password. This should add in a value in the Users table of the database, so that one can signin using this account. This newly added value in the Users table doesn’t need to actually update in techeria_db sql database in the public repository-creating an account can be temporary data on your local machine. 
 
 
-
+[test](https://drive.google.com/file/d/1rW2WweOVpmj4qDBmsBySF-GR1sVpRAiV/view?usp=sharing)
+![test 2](https://drive.google.com/file/d/1rW2WweOVpmj4qDBmsBySF-GR1sVpRAiV/view?usp=sharing)
 
 
 
