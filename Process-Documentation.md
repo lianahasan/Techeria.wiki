@@ -35,3 +35,9 @@ Process documentation represents all documents produced during development and m
 | 29 | Dropdown Category |As a user I want to be able to access the categories from the toolbar.| Must have | Adding a dropdown to the categories in the toolbar.
 | 23 | Authentication |As a user I want to be able to be authenticated.| Must have | Completing user authentication.
 | [6](https://github.com/lianahasan/Techeria/issues/6) | Search Item |As a user I want to be able to click on an item in the search results and see the information on the Item Page. | Must have | Upon clicking an item, it sends you to a page that displays all the information about that item. All the information should be taken from the database.
+| [4](https://github.com/lianahasan/Techeria/issues/4) | Shopping Cart |As a user I want a shopping cart at the top so that I can access my shopping cart.  | Must have | Add in the shopping cart logo at the top, that sends you to a webpage that is your shopping cart.
+| [39](https://github.com/lianahasan/Techeria/issues/39) | Recently Viewed Products |As a user I want to see Recently viewed products | Must have | I expect to have a quick glance at the recent viewed products. 
+| [36](https://github.com/lianahasan/Techeria/issues/36) | Products | As a user I expect product pages | Must have | I want to make sure I see all the products available on the e-commerce site when I click on the product page.
+| [1](https://github.com/lianahasan/Techeria/issues/1) | Logo | As a user I want a logo at the top so that I can see it and be able to get to the home page from it. | Must have | Create a logo and add it to the top of the website. Logo should be clickable and leads to the home page.
+
+
