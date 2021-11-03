@@ -13,6 +13,8 @@ First Iteration:
 
 [Design Documentation](https://drive.google.com/file/d/1McFVzV1mPetkPiEpymJnguyTArGQQhGx/view?usp=sharing)
 
+[First Iteration Slides](https://docs.google.com/presentation/d/1ufpiEIKrGky3ex37Dozu0uHwyVyw93Wke8uA6Gz1ZPk/edit?usp=sharing)
+
 
 
 
