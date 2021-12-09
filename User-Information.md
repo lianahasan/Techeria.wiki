@@ -28,7 +28,8 @@ This carousel features our latest products that our users might enjoy.
 
 
 **Payment**
-[Payment URL](https://drive.google.com/file/d/1jCbwGcCRfNYzcybdTI3hAQkrZvhQUtJS/view?usp=sharing)
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+[Payment URL](file:///Users/nisha/Downloads/payment.gif)
 
 
 
