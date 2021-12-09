@@ -20,8 +20,9 @@ Navbar: The website toolbar consists of a
 
 
 **Log in/Sign up:** Users can utilize the log in dropdown button on the navbar right corner to login as a buyer, seller or admin. If the user doesn't have an account, then the sign-up button in the dropdown can be used to make an account like so: 
+<img width="1211" alt="Screen Shot 2021-12-08 at 8 54 29 PM" src="https://user-images.githubusercontent.com/29221005/145320047-996da5c8-0a04-4ffd-b42a-1a50e048b85e.png">
 
-![Screen Recording 2021-11-03 at 3 08 21 PM (1)](https://user-images.githubusercontent.com/29221005/140177598-307eefa1-0a58-4624-bea0-b84f77ae54b8.gif)
+<img width="1296" alt="Screen Shot 2021-12-08 at 8 55 25 PM" src="https://user-images.githubusercontent.com/29221005/145320149-61b376bf-7646-4f61-86c2-e8cc9cef17f6.png">
 
 **Carousel Slideshow**
 This carousel features our latest products that our users might enjoy. 
