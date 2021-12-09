@@ -40,7 +40,10 @@ On the Navbar, click on Catergories to see the dropdown of all the product categ
 **Add to Cart**
 Add your desired products to the shopping cart on the right top corner, using the Add to Cart button. 
 ![AddtoCart](https://user-images.githubusercontent.com/29221005/145318708-879160fb-8b50-4674-bf04-bb32bed2ed26.gif)
+
+
 **Buyer Add Product**
+
 <img width="570" alt="Screen Shot 2021-12-08 at 9 03 03 PM" src="https://user-images.githubusercontent.com/29221005/145320935-abd8b5ab-968c-414d-9113-e22622fdd993.png">
 
 <img width="761" alt="Screen Shot 2021-12-08 at 9 02 46 PM" src="https://user-images.githubusercontent.com/29221005/145320958-15d7eed8-86bc-4ecc-bc55-76e8705e5f45.png">
