@@ -40,6 +40,10 @@ This carousel features our latest products that our users might enjoy.
 
 **Add to Cart**
 ![AddtoCart](https://user-images.githubusercontent.com/29221005/145318708-879160fb-8b50-4674-bf04-bb32bed2ed26.gif)
+**Buyer Add Product**
+<img width="570" alt="Screen Shot 2021-12-08 at 9 03 03 PM" src="https://user-images.githubusercontent.com/29221005/145320935-abd8b5ab-968c-414d-9113-e22622fdd993.png">
+
+<img width="761" alt="Screen Shot 2021-12-08 at 9 02 46 PM" src="https://user-images.githubusercontent.com/29221005/145320958-15d7eed8-86bc-4ecc-bc55-76e8705e5f45.png">
 
 &&Contact Us**
 <img width="1437" alt="Screen Shot 2021-12-08 at 7 38 45 PM" src="https://user-images.githubusercontent.com/29221005/145318810-8df7e3fa-05ce-41c7-b836-e8e3ecd3117f.png">
