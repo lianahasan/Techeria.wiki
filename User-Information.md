@@ -25,11 +25,31 @@ Navbar: The website toolbar consists of a
 
 **Carousel Slideshow**
 This carousel features our latest products that our users might enjoy. 
+![Carousel](https://user-images.githubusercontent.com/29221005/145319823-c86056cb-49e8-43c1-bec4-45f0ac49d8e5.gif)
+
+**View Products**
+![Products](https://user-images.githubusercontent.com/29221005/145318695-baa724d4-60e5-4eca-9dcc-05caa68e79ec.gif)
+
+**View all Categories**
+<img width="848" alt="Screen Shot 2021-12-08 at 7 36 49 PM" src="https://user-images.githubusercontent.com/29221005/145318735-dd221970-085f-4fe5-be27-1f2977b9cfd5.png">
 
 
 **Payment**
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
-[Payment URL](file:///Users/nisha/Downloads/payment.gif)
+![payment](https://user-images.githubusercontent.com/29221005/145318324-f1cc045e-0fb6-49bb-b2a7-e9d5d2b59c64.gif)
+
+**Add to Cart**
+![AddtoCart](https://user-images.githubusercontent.com/29221005/145318708-879160fb-8b50-4674-bf04-bb32bed2ed26.gif)
+
+&&Contact Us**
+<img width="1437" alt="Screen Shot 2021-12-08 at 7 38 45 PM" src="https://user-images.githubusercontent.com/29221005/145318810-8df7e3fa-05ce-41c7-b836-e8e3ecd3117f.png">
+
+**Sign Up for our Newsletter"
+<img width="1440" alt="Screen Shot 2021-12-08 at 7 49 28 PM" src="https://user-images.githubusercontent.com/29221005/145318965-34e3ccc9-712d-4bf3-99ba-aa26781d7256.png">
+
+
+
+
+
 
 
 
