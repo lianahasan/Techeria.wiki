@@ -27,6 +27,11 @@ Navbar: The website toolbar consists of a
 This carousel features our latest products that our users might enjoy. 
 
 
+**Payment**
+[Payment URL](https://drive.google.com/file/d/1jCbwGcCRfNYzcybdTI3hAQkrZvhQUtJS/view?usp=sharing)
+
+
+
 
 **Troubleshooting Guide**
 
